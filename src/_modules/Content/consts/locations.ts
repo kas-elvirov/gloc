@@ -57,6 +57,15 @@ export const POSSIBLE_REPO_LOCATIONS: RepoLocationConfig[] = [
   {
     userLocation: CurrentUserLocation.SinglePage,
     selector: 'querySelector',
+    pathToSelectRepoName: '[data-testid="repo-name-link"]',
+    placeToInsert: '#repo-title-component > div',
+  },
+  /**
+   * Legacy repo page layout (before #190), kept as a fallback
+   */
+  {
+    userLocation: CurrentUserLocation.SinglePage,
+    selector: 'querySelector',
     pathToSelectRepoName: 'div.d-flex.mb-3.px-3.px-lg-5 > div > div > strong a',
     placeToInsert: '[data-target="context-region-controller.contextRegion"]',
   },
