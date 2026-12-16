@@ -22,6 +22,7 @@ const initApp = debounce(() => {
     const newItem = document.createElement('li');
     newItem.id = appConfig.appId;
     newItem.textContent = '';
+    newItem.style.listStyle = 'none';
 
     placeToMountNode.appendChild(newItem.cloneNode(true));
 
